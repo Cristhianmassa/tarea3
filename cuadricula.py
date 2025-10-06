@@ -68,7 +68,7 @@ class Cuadricula:
 
 # Ejemplo de uso
 if __name__ == "__main__":
-    cuad = Cuadricula(5, 10, 40)  # 5 filas, 8 columnas, 30% oscuras
+    cuad = Cuadricula(5, 10, 50)  # 5 filas, 8 columnas, 40% oscuras
     ag = Agente(cuad)
     cuad.imprimir(agente=ag)
 
